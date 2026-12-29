@@ -1,1 +1,1 @@
-A simple, responsive, multi-currency personal budget planner that runs entirely in your browser. Track monthly income, expenses, emergency funds, savings goals, and actual transaction history with zero backend or ac
+A simple, responsive, multi-currency personal budget planner that runs entirely in your browser. Track monthly income, expenses, emergency funds, savings goals, and actual transaction history with zero backend or account.
